@@ -1,0 +1,401 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .nav {
+      background-color: rgb(72, 72, 82);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: lightgray;
+    }
+
+    /* Hamburger */
+    .menu-icon {
+      display: none;
+      font-size: 28px;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Mobile & Tablet */
+    @media (max-width: 1024px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: rgb(72, 72, 82);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-icon {
+        display: block;
+      }
+    }
+
+
+.Project {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; 
+  height: auto;
+  gap: 10px;
+}
+
+li {
+  list-style: none;
+}
+
+.project-link {
+  border: none;
+  background-color: #77797a;
+  cursor: pointer;
+  padding: 10px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 50px;
+    margin-bottom: 50px;
+
+}
+
+.Project a {
+  color: rgb(248, 247, 247);
+}
+
+.Project a:hover {
+  background-color: #14202c;
+  color: white;
+  border: none;
+}
+
+.btn {
+  margin: 10px;
+  padding: 10px;
+  background-color: gray;
+  border: none;
+  border-radius: 50px;
+  width: 200px;
+  margin-bottom: 50px;
+    margin-top: 150px;
+
+}
+
+.btn a {
+  text-decoration: none;
+  color: white;
+}
+
+.btn:hover {
+  color: white;
+  background-color: #0c0e0d;
+}
+
+.color-switcher {
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  width: 70px;
+  height: 70px;
+  border: 2px solid #212121;
+  margin: 0 5px;
+  cursor: pointer;
+  margin-bottom: 50px;
+}
+
+#grey { background-color: grey; }
+#white { background-color: white; }
+#blue { background-color: blue; }
+#yellow { background-color: yellow; }
+
+.container {
+  align-content: center;
+  background-color: #9c9a9a;
+  padding: 100px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: auto;
+    margin-bottom: 50px;
+  margin-top: 50px;
+
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+}
+
+.bmi-calculator {
+  text-align: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  color: #131212;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.results {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.guide-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.guide-range {
+  font-weight: bold;
+}
+
+.clock {
+  color: #0c0e0d;
+  font-size: 70px;
+  font-weight: bold;
+  padding: 30px 60px;
+  border: 5px solid #171818;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.date {
+  margin-top: 10px;
+  color: #0c0e0d;
+  font-size: 70px;
+  font-weight: bold;
+  padding: 30px 60px;
+  border: 5px solid #171818;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.wrapper {
+  font-family: Arial, sans-serif;
+  background-color: #212121;
+  color: #fff;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  text-align: center;
+    margin-top: 50px;
+
+}
+
+.game-container {
+  margin-top: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.guessField {
+  width: 100%;
+  max-width: 250px;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+}
+
+.guessSubmit {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.guessSubmit:hover {
+  background-color: #0056b3;
+}
+
+.resultParas {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.resultParas p {
+  margin: 5px 0;
+}
+
+.guesses {
+  font-weight: bold;
+}
+
+.lowOrHi {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+@media (max-width: 1024px) {
+  .Project {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-link, .btn {
+    width: 80%;
+    text-align: center;
+  }
+
+  .container {
+    padding: 50px;
+    width: 90%;
+  }
+
+  .clock, .date {
+    font-size: 50px;
+    padding: 20px 40px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    overflow-x: hidden; /* stop horizontal scroll */
+  }
+
+  .Project {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .Project li {
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .project-link, .btn {
+    width: 90%;
+    max-width: 300px;
+    font-size: 14px;
+    padding: 8px;
+    margin: 5px auto;
+  }
+
+  .button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .container {
+    padding: 15px;
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .clock, .date {
+    font-size: 28px;
+    padding: 10px 15px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .guessField {
+    width: 80%;
+    max-width: 200px;
+  }
+
+  button, .guessSubmit {
+    font-size: 14px;
+    padding: 8px;
+    width: 80%;
+    max-width: 250px;
+  }
+}
